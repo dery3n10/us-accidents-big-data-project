@@ -1,0 +1,22 @@
+# Dataset files must not be uploaded
+*.csv
+*.csv.gz
+*.gz
+*.zip
+
+# Credentials and environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
